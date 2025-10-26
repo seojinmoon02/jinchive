@@ -1,0 +1,81 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+/* menu text st */
+a {
+  color: #aeaeae;             /* 검은색 글자 */
+  text-decoration: none;  /* 밑줄 제거 */
+}
+a:hover {
+  color: rgb(0, 0, 0);       /* 살짝 강조 색 */
+}
+
+/* zin st */
+h1 {
+  color: black;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 6fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  gap: 1.5px;
+  background-color: #aeaeae;  
+  padding: 1px;
+}
+
+.container div {
+  background-color: white;
+  padding: 10px;
+}
+
+.container div.home {
+  font-family: sans-serif;
+  font-weight: 600;
+  font-size: 0.5em;
+  text-align: left;
+  padding: 1px;
+  padding-left: 10px;
+}
+
+.container div.menu {
+  font-family: sans-serif;
+  font-weight: 300;
+  font-size: 1em;
+  text-align: left;
+}
+.container div.darkmode {
+  font-family: sans-serif;
+  font-weight: 300;
+  font-size: 1em;
+  text-align: right;
+}
+
+.container2 {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 10px;
+  background-color: white;  
+  padding: 10px;
+  margin: 100px;
+  margin-left: 200px;
+  margin-right: 200px;
+}
+
+.container2 div {
+  height: 300px;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: #aeaeae;
+  padding: 10px;
+}
+
+.container2 div.box {
+  background-color: white;
+  padding: 10px;
+}
+
+canvas {
+  display: block;
+}
